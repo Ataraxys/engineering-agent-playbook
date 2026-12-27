@@ -18,12 +18,13 @@ The expected behaviour: understand the user outcome, inspect the real project, r
 
 ## Quick start
 
-1. Copy `AGENTS.md` to the root of your project.
-2. Copy `.github/copilot-instructions.md` if using GitHub Copilot.
-3. For Codex, copy `.agents/skills/` into the project root (or retain this repository as a submodule/reference). Codex discovers repository skills under `.agents/skills`.
-4. For GitHub Copilot, optionally copy selected profiles from `.github/agents/` to use specialist agents.
-5. Add the adopting project's own product vision, architecture, domain invariants, commands, and release criteria. Do not copy UltimateManager-specific business rules into this generic playbook.
-6. Run the [project onboarding audit](workflows/PROJECT_ONBOARDING_AUDIT.md).
+1. Clone this repository and run the safe installer from the target project's root folder:
+   - PowerShell: `./scripts/install_playbook.ps1 ../YourProject -IncludeCopilotAgents`
+   - Bash: `bash scripts/install_playbook.sh ../YourProject --include-copilot-agents`
+2. The installer copies `AGENTS.md`, principles, workflows, templates, Codex skills, and Copilot instructions. Specialist Copilot profiles are optional.
+3. Existing target files are never overwritten. Review skipped files and merge the guidance into your project's current instructions.
+4. Add the adopting project's own product vision, architecture, domain invariants, commands, and release criteria. Do not copy project-specific business rules into this generic playbook.
+5. Run the [project onboarding audit](workflows/PROJECT_ONBOARDING_AUDIT.md).
 
 See [adoption guide](integrations/ADOPTION.md) and [Codex integration](integrations/CODEX.md).
 
@@ -40,6 +41,7 @@ See [adoption guide](integrations/ADOPTION.md) and [Codex integration](integrati
 | `templates/` | Audit, bug, UX, performance, ADR, and pass reports |
 | `integrations/` | Tool-specific adoption and portability |
 | `examples/` | Illustrative evidence-based reports |
+| `scripts/` | Safe installers and repository self-validation |
 
 ## The central rule
 
