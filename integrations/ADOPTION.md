@@ -1,16 +1,22 @@
 # Adoption Guide
 
 ## Minimal adoption
-Copy `AGENTS.md` to the root of a project. Copy `integrations/.github/copilot-instructions.md` to `.github/copilot-instructions.md` when using GitHub Copilot. Keep the full playbook accessible as a separate reference repository, submodule, subtree, or copied docs folder.
+Copy `AGENTS.md` to the root of a project. Copy `.github/copilot-instructions.md` when using GitHub Copilot. Keep the playbook accessible as a separate reference repository, submodule, subtree, or copied docs folder.
 
 ## Codex
-Use root `AGENTS.md` as the compact authoritative contract. Add nested `AGENTS.md` files only for genuinely path-specific rules. Ensure product vision, architecture, ADRs, roadmap, and commands are discoverable.
+- Put the concise universal contract in root `AGENTS.md`.
+- Copy `.agents/skills/` into the adopting repository for automatic repository-level skill discovery.
+- Add nested `AGENTS.md` only for path-specific constraints.
+- Make product vision, architecture, ADRs, roadmap, and commands discoverable.
 
 ## GitHub Copilot
-Copy the supplied Copilot instructions to the adopting repository's `.github/copilot-instructions.md`. Add path-scoped instructions only when folders have materially different constraints.
+- Copy `.github/copilot-instructions.md` to the adopting repository.
+- Optionally copy selected `.github/agents/*.agent.md` profiles for specialist agents.
+- Add path-scoped instructions only when folders have materially different constraints.
+- Verify in the target Copilot client that the expected repository instructions/profile are loaded.
 
 ## Other agents
-Verify each tool's current official documentation for repository-level and path-scoped instruction discovery. Do not assume one vendor's convention works for another. Include the operating contract in the agent's project context if required.
+Verify each tool's current official documentation for repository-level and path-scoped instruction discovery. Do not assume one vendor's convention works for another. Include the operating contract in the agent's context if required.
 
 ## Project-specific documents
 Each project should define:
@@ -22,8 +28,8 @@ Each project should define:
 
 The playbook defines how to work. The project repository defines what the product is and which constraints are authoritative.
 
-## Update adopters
-Review playbook diffs and selectively propagate updates. Do not overwrite project-specific additions blindly.
+## Keep the playbook reusable
+Do not copy project-specific business invariants into this repository. When adopting it, add project rules locally. When updating adopters, review diffs and selectively propagate updates; never overwrite project-specific additions blindly.
 
 ## Security
 Never put credentials, private customer data, or production logs in the playbook. Use synthetic examples only.
