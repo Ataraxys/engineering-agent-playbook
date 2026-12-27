@@ -1,7 +1,17 @@
 # Adoption Guide
 
 ## Minimal adoption
-Copy `AGENTS.md` to the root of a project. Copy `.github/copilot-instructions.md` when using GitHub Copilot. Keep the playbook accessible as a separate reference repository, submodule, subtree, or copied docs folder.
+Clone this playbook, then run one of the safe installers from the playbook checkout:
+
+```powershell
+.\\scripts\\install_playbook.ps1 C:\\src\\YourProject -IncludeCopilotAgents
+```
+
+```bash
+bash ./scripts/install_playbook.sh ../YourProject --include-copilot-agents
+```
+
+The installers copy `AGENTS.md`, principles, workflows, templates, Codex skills, and repository-wide Copilot instructions. Copilot custom-agent profiles are optional. Existing files are never overwritten; skipped files must be reviewed and merged manually. Keep this repository available as the source of updates.
 
 ## Codex
 - Put the concise universal contract in root `AGENTS.md`.
