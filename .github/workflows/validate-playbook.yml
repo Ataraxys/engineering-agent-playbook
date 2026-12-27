@@ -34,7 +34,7 @@ jobs:
           test -f "$temp_root/project/AGENTS.md"
           test -f "$temp_root/project/.agents/skills/engineering-pass/SKILL.md"
           test -f "$temp_root/project/.github/copilot-instructions.md"
-          printf '%s\\n' '# Project-specific instructions' > "$temp_root/project/AGENTS.md"
+          printf '%s\n' '# Project-specific instructions' > "$temp_root/project/AGENTS.md"
           bash scripts/install_playbook.sh "$temp_root/project" >/dev/null
           grep -qx '# Project-specific instructions' "$temp_root/project/AGENTS.md"
           echo "Installer smoke test passed; existing project instructions were preserved."
