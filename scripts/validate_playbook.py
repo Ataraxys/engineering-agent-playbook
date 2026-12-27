@@ -19,6 +19,8 @@ REQUIRED = [
     "CONTRIBUTING.md",
     "CHANGELOG.md",
     "LICENSE",
+    "scripts/install_playbook.sh",
+    "scripts/install_playbook.ps1",
     "integrations/ADOPTION.md",
     "integrations/CODEX.md",
 ]
