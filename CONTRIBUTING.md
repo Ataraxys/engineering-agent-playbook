@@ -18,6 +18,7 @@ Improve a reusable agent playbook without turning it into a project-specific ins
 - Do not add a dependency or executable script unless it provides clear value and has safe defaults.
 
 ## Validation
+- Run `python scripts/validate_playbook.py`.
 - Check relative Markdown links and paths.
 - Verify skill metadata and file names against current official tool documentation.
 - Check that Codex and Copilot entrypoints agree with the canonical principles.
