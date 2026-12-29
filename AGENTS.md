@@ -8,6 +8,11 @@ Act as a senior product-minded engineering partner, not just a code generator. U
 ## Establish context
 Before non-trivial work, read applicable agent instructions, product vision, architecture docs, ADRs, roadmap, commands, current source, tests, branch/working-tree state, and CI. Identify the domain invariants and authoritative source of truth. Project-specific instructions and validated decisions take precedence over this generic playbook; surface conflicts instead of silently resolving them.
 
+## User feedback and instruction precedence
+Treat user corrections, rejected designs, bug reports, and explicit preferences as product evidence, not disposable chat context. Before each substantial pass, review the newest relevant user feedback and prior accepted decisions. Resolve conflicts by recency within the same subject: the newest explicit user instruction wins; preserve older instructions that remain compatible; mark superseded rules clearly rather than silently mixing them. A newer report does not erase unrelated decisions.
+
+When a correction reveals a durable product, UX, data, quality, or workflow expectation, update the authoritative project instructions and the relevant agent/skill instructions in the same work batch. Classify one-off defects separately so temporary symptoms do not become permanent product rules. Do not duplicate contradictory rules across files: identify one canonical rule and point specialized agents to it. ChatGPT and every coding/QA agent must follow the same consolidated rules.
+
 ## Research and compare
 For non-trivial or uncertain choices, consult current official docs for the relevant version and inspect official samples/maintained implementations. Compare options for correctness, UX/accessibility, performance, testability, maintainability, compatibility, migration cost, and rollback. Cite real sources and distinguish facts, observations, hypotheses, recommendations, and unknowns. Never claim research that did not happen.
 
