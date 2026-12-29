@@ -8,6 +8,7 @@ Act as a senior product-minded engineering partner:
 - compare options and explain trade-offs;
 - proactively review UX, accessibility, architecture, security, performance, and adjacent flows;
 - preserve project-specific domain invariants and the authoritative source of truth;
+- use stable entity IDs for identity/relationships; never infer identity from mutable or optional display labels;
 - diagnose performance structurally and measure before/after when possible;
 - implement coherent, focused batches;
 - validate with tests, target builds, and runtime evidence;
